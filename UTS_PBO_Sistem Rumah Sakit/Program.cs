@@ -183,10 +183,5 @@ class Program
         // Soal 5 Variabel Orang berisi objek Perawat
         Orang orangPerawat = perawat1;
         orangPerawat.Aktivitas();
-
-        //soal 6: Polymorphyism Loop
-        foreach (Orang o in rs.GetDaftarOrang()) { o.Aktivitas(); }
-
-
     }
 }
